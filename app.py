@@ -57,6 +57,20 @@ st.caption(
     "bootstrap uncertainty quantification, and deterministic risk-tier routing."
 )
 
+with st.expander("How to Use These Inputs (User Guide)"):
+    st.markdown(
+        """
+        Use the **left sidebar** to simulate a consumer loan application ($500–$50,000) and inspect how the model scores default risk:
+        * **Include Lender Features (Grade & Interest Rate):** Turn **ON** to include the bank's pre-assigned loan grade and interest rate, or **OFF** to evaluate the applicant strictly on their personal financial profile.
+        * **Age & Annual Income ($):** Applicant's age and gross yearly income before taxes (used automatically to compute their loan-to-income ratio).
+        * **Home Ownership:** Current housing situation (`RENT`, `MORTGAGE` if paying off an existing home loan, `OWN` outright, or `OTHER`).
+        * **Employment Length:** Total years at current/recent employment. Checking **Unverified / Missing** automatically routes the application to `MANUAL_REVIEW` for safety.
+        * **Loan Intent & Loan Amount ($):** Purpose of the consumer loan (`EDUCATION`, `MEDICAL`, `VENTURE`, `PERSONAL`, `DEBTCONSOLIDATION`, `HOMEIMPROVEMENT`) and requested dollar amount.
+        * **Prior Default on File (`Y`/`N`) & Credit History Length:** Whether the applicant has a past default on their credit bureau file and how many years of credit history they have.
+        * **Lender-Assigned Fields (`Loan Grade A–G` & `Interest Rate %`):** Internal risk rating (`A` = lowest risk, `G` = highest risk) and annual interest rate (active when the top toggle is ON).
+        """
+    )
+
 artifacts = train_and_evaluate()
 
 # --- Sidebar: Applicant Inputs & Governance Toggle ---
