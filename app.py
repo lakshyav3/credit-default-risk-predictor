@@ -52,10 +52,8 @@ def train_and_evaluate(csv_path: str = "credit_risk_dataset.csv") -> dict:
 
 
 st.title("Credit Risk & Policy Decision Engine")
-#st.caption(
- #   "From-scratch L2 Logistic Regression (NumPy), leak-free preprocessing, "
-  #  "bootstrap uncertainty quantification, and deterministic risk-tier routing."
-#)
+st.caption(
+    "Results are only based on the dataset that was trained cannot be generalized")
 
 with st.expander("USER GUIDE"):
     st.markdown(
