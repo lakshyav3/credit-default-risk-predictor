@@ -52,12 +52,12 @@ def train_and_evaluate(csv_path: str = "credit_risk_dataset.csv") -> dict:
 
 
 st.title("Credit Risk & Policy Decision Engine")
-st.caption(
-    "From-scratch L2 Logistic Regression (NumPy), leak-free preprocessing, "
-    "bootstrap uncertainty quantification, and deterministic risk-tier routing."
-)
+#st.caption(
+ #   "From-scratch L2 Logistic Regression (NumPy), leak-free preprocessing, "
+  #  "bootstrap uncertainty quantification, and deterministic risk-tier routing."
+#)
 
-with st.expander("How to Use These Inputs (User Guide)"):
+with st.expander("USER GUIDE"):
     st.markdown(
         """
         Use the **left sidebar** to simulate a consumer loan application ($500–$50,000) and inspect how the model scores default risk:
